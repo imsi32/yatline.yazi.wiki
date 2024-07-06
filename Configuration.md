@@ -36,7 +36,7 @@ Each side of either header-line or status-line contains 3 sections. For each sec
 > ![sections_un_set](https://github.com/imsi32/yatline.yazi/assets/81227251/4ff11bf5-d37f-478b-9822-4cbdcf024a20)
 
 # Permissions
-These colors are used in permission component.
+These colors are used in the permission component.
 
 > e.g. Permission foreground colors:
 > ```lua
@@ -64,4 +64,97 @@ Tab's width can be changed in config. If the tab width is small, there will be n
 > ![tabs_zero_width](https://github.com/imsi32/yatline.yazi/assets/81227251/8d09c454-6697-49d5-b81f-2beb5de6a3ba)
 
 # Count
-TODO
+These icons from [Nerd Fonts](https://www.nerdfonts.com/) (or any length of string) and foreground colors are used in the count component.
+
+> e.g. Count configuration:
+> ``` lua
+> selected = { icon = "󰻭", fg = "yellow" },
+> copied = { icon = "", fg = "green" },
+> cut = { icon = "", fg = "red" },
+> ```
+> ![count_selected_and_copied](https://github.com/imsi32/yatline.yazi/assets/81227251/de1c437d-3e47-43a7-874a-f45a7deb2c6c)  
+> ![count_selected_and_cut](https://github.com/imsi32/yatline.yazi/assets/81227251/368408dd-f7ed-4a3e-8c9f-835b3c17323b)
+
+# Tasks
+These icons from [Nerd Fonts](https://www.nerdfonts.com/) (or any length of string) and foreground colors are used in the task related components.
+
+> e.g. Tasks configuration:
+> ``` lua
+> total = { icon = "󰮍", fg = "yellow" },
+> succ = { icon = "", fg = "green" },
+> fail = { icon = "", fg = "red" },
+> found = { icon = "󰮕", fg = "blue" },
+> processed = { icon = "󰐍", fg = "green" },
+> ```
+> ![task_states](https://github.com/imsi32/yatline.yazi/assets/81227251/592e38b0-6035-4e2b-a71b-c86ef4489b22)  
+> ![task_workload](https://github.com/imsi32/yatline.yazi/assets/81227251/30306058-4672-4e1e-be3d-b4844718fec9)
+
+# Lines
+There is two line: header-line and status-line. For each line there two side to be considered: left and right. For each side there are three section: a, b and c. For each section any number of components can be added. If there is no component in line, Yazi's equivalent line will be used instead of that line.
+
+> e.g. Lines configuration:
+> ``` lua
+> header_line = {
+> 	left = {
+> 		section_a = {
+>         		{type = "string", custom = true, name = "a"},
+> 		},
+> 		section_b = {
+>         		{type = "string", custom = true, name = "b"},
+>         		{type = "string", custom = true, name = "left"},
+> 		},
+> 		section_c = {
+>         		{type = "string", custom = true, name = "c"},
+>         		{type = "string", custom = true, name = "left"},
+>         		{type = "string", custom = true, name = "header"},
+> 		}
+> 	},
+> 	right = {
+> 		section_a = {
+>         		{type = "string", custom = true, name = "a"},
+> 		},
+> 		section_b = {
+>         		{type = "string", custom = true, name = "b"},
+>         		{type = "string", custom = true, name = "right"},
+> 		},
+> 		section_c = {
+>         		{type = "string", custom = true, name = "c"},
+>         		{type = "string", custom = true, name = "right"},
+>         		{type = "string", custom = true, name = "header"},
+> 		}
+> 	}
+> },
+>
+> status_line = {
+> 	left = {
+> 		section_a = {
+>         		{type = "string", custom = true, name = "status"},
+>         		{type = "string", custom = true, name = "left"},
+>         		{type = "string", custom = true, name = "a"},
+> 		},
+> 		section_b = {
+>         		{type = "string", custom = true, name = "left"},
+>         		{type = "string", custom = true, name = "b"},
+> 		},
+> 		section_c = {
+>         		{type = "string", custom = true, name = "c"},
+> 		}
+> 	},
+> 	right = {
+> 		section_a = {
+>         		{type = "string", custom = true, name = "status"},
+>         		{type = "string", custom = true, name = "right"},
+>         		{type = "string", custom = true, name = "a"},
+> 		},
+> 		section_b = {
+>         		{type = "string", custom = true, name = "right"},
+>         		{type = "string", custom = true, name = "b"},
+> 		},
+> 		section_c = {
+>         		{type = "string", custom = true, name = "c"},
+> 		}
+> 	}
+> },
+> ```
+> ![header_line](https://github.com/imsi32/yatline.yazi/assets/81227251/db4a3d34-338a-4a49-88e7-6a2298d25fd6)  
+> ![status_line](https://github.com/imsi32/yatline.yazi/assets/81227251/fbb0b983-a184-4b23-8540-236a73130d3d)
