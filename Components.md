@@ -148,3 +148,34 @@ Create a component that has number of task workloads. Colors of these component 
 > {type = "coloreds", custom = false, name = "task_workload"},
 > ```
 > ![task_workload](https://github.com/imsi32/yatline.yazi/assets/81227251/70ca67ad-384f-4d73-a244-ae9745831ef5)
+
+### String-based Component
+Create a component that has a colored string-based component.
+
+> e.g.
+> ```lua
+> {type = "coloreds", custom = false, name = "string_based_component", params = {"date", "blue", {"%A, %d %B %Y"}}},
+> ```
+
+# Line-based Components
+These components are the most complex components type. They need to manually created and adjusted.
+
+## Custom
+A custom parameter lets you create components from the given line in name parameter.
+
+> e.g. A custom component
+> ```lua
+> {type = "line", custom = true, name = custom_line},
+> ```
+
+## Default
+### Tabs
+Create a component that shows tabs. The side which will be needs to be written again in params parameter. 
+
+> e.g.
+> ```lua
+> {type = "line", custom = false, name = "tabs", params = {"left"}},
+> ```
+> ![tabs_normal](https://github.com/imsi32/yatline.yazi/assets/81227251/fed8724d-8be8-4b5f-8881-cdd6609a0cb1)  
+> ![tabs_select](https://github.com/imsi32/yatline.yazi/assets/81227251/41891ca6-4844-4c36-9a21-3bbe46b50ec1)  
+> ![tabs_un_set](https://github.com/imsi32/yatline.yazi/assets/81227251/6cf61f61-0e62-4705-8b73-427f1fe12222)  
