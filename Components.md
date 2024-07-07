@@ -98,3 +98,53 @@ Create a component that has date according to the given format (See [formats](ht
 > {type = "string", custom = false, name = "date", params = {"%A, %d %B %Y"}},
 > ```
 
+# Coloreds-based Components
+Coloreds is an array of pair of string and color. These components used to multi-colorize single component but they can also used with single pair of string and color, too.
+
+## Custom
+A custom parameter lets you create components from the given coloreds in name parameter.
+
+> e.g. A custom component
+> ```lua
+> {type = "coloreds", custom = true, name = {{"Hello ", "red"}, {"World", "green"}}},
+> ```
+
+## Default
+### Permissions
+Create a component that has hovered file's or directory's permissions. Colors of these component can be configured in config.
+
+> e.g.
+> ```lua
+> {type = "coloreds", custom = false, name = "permissions"},
+> ```
+> ![permissions](https://github.com/imsi32/yatline.yazi/assets/81227251/57ea6c10-c8fb-497e-933d-8a900e1c5fa8)
+
+
+### Count
+Create a component that has number of selected and yanked (copied or cut) files of the active tab. Colors of these component can be configured in config.
+
+> e.g.
+> ```lua
+> {type = "coloreds", custom = false, name = "count"},
+> ```
+> ![count_selected_and_copied](https://github.com/imsi32/yatline.yazi/assets/81227251/4780677c-7e35-4a4c-93a4-6dc99d5b287b)  
+> ![count_selected_and_cut](https://github.com/imsi32/yatline.yazi/assets/81227251/860d1376-39b8-4b06-ab7a-2b8d5214f6b6)
+
+
+### Task States
+Create a component that has number of task states. Colors of these component can be configured in config.
+
+> e.g.
+> ```lua
+> {type = "coloreds", custom = false, name = "task_states"},
+> ```
+> ![task_states](https://github.com/imsi32/yatline.yazi/assets/81227251/21b3ca61-9dca-453e-9b16-6d34ed02930d)
+
+### Task Workload
+Create a component that has number of task workloads. Colors of these component can be configured in config.
+
+> e.g.
+> ```lua
+> {type = "coloreds", custom = false, name = "task_workload"},
+> ```
+> ![task_workload](https://github.com/imsi32/yatline.yazi/assets/81227251/70ca67ad-384f-4d73-a244-ae9745831ef5)
