@@ -28,6 +28,7 @@ git clone https://github.com/imsi32/yatline.yazi.git ~/.config/yazi/plugins/yatl
 require("yatline"):setup({
 	section_separator = { open = "", close = "" },
 	part_separator = { open = "", close = "" },
+	inverse_separator = { open = "", close = "" },
 
 	style_a = {
 		fg = "black",
@@ -47,6 +48,7 @@ require("yatline"):setup({
 	permissions_s_fg = "darkgray",
 
 	tab_width = 20,
+	tab_use_inverse = false,
 
 	selected = { icon = "󰻭", fg = "yellow" },
 	copied = { icon = "", fg = "green" },
@@ -57,6 +59,11 @@ require("yatline"):setup({
 	fail = { icon = "", fg = "red" },
 	found = { icon = "󰮕", fg = "blue" },
 	processed = { icon = "󰐍", fg = "green" },
+
+	show_background = true,
+
+	display_header_line = true,
+	display_status_line = true,
 
 	header_line = {
 		left = {
@@ -115,6 +122,7 @@ require("yatline"):setup({
 require("yatline"):setup({
 	section_separator = { open = "", close = "" },
 	part_separator = { open = "", close = "" },
+	inverse_separator = { open = "", close = "" },
 
 	style_a = {
 		fg = "black",
@@ -134,6 +142,7 @@ require("yatline"):setup({
 	permissions_s_fg = "darkgray",
 
 	tab_width = 20,
+	tab_use_inverse = false,
 
 	selected = { icon = "󰻭", fg = "yellow" },
 	copied = { icon = "", fg = "green" },
@@ -144,6 +153,11 @@ require("yatline"):setup({
 	fail = { icon = "", fg = "red" },
 	found = { icon = "󰮕", fg = "blue" },
 	processed = { icon = "󰐍", fg = "green" },
+
+	show_background = true,
+
+	display_header_line = true,
+	display_status_line = true,
 
 	header_line = {
 		left = {
@@ -196,6 +210,7 @@ require("yatline"):setup({
 require("yatline"):setup({
 	section_separator = { open = "", close = "" },
 	part_separator = { open = "", close = "" },
+	inverse_separator = { open = "", close = "" },
 
 	style_a = {
 		fg = "black",
@@ -215,6 +230,7 @@ require("yatline"):setup({
 	permissions_s_fg = "darkgray",
 
 	tab_width = 20,
+	tab_use_inverse = false,
 
 	selected = { icon = "󰻭", fg = "yellow" },
 	copied = { icon = "", fg = "green" },
@@ -225,6 +241,11 @@ require("yatline"):setup({
 	fail = { icon = "", fg = "red" },
 	found = { icon = "󰮕", fg = "blue" },
 	processed = { icon = "󰐍", fg = "green" },
+
+	show_background = true,
+
+	display_header_line = true,
+	display_status_line = true,
 
 	header_line = {
 		left = {
