@@ -5,6 +5,7 @@ Separators are placed between components. Their colors are decided by these comp
 > ```lua
 > section_separator = { open = "", close = "" },
 > part_separator = { open = "", close = "" },
+> inverse_separator = { open = "", close = "" },
 > ```
 > ![separator_as_icon](https://github.com/imsi32/yatline.yazi/assets/81227251/1239d8de-717f-4e2d-a87e-44864d7f67b6)
 
@@ -12,6 +13,7 @@ Separators are placed between components. Their colors are decided by these comp
 > ```lua
 > section_separator = { open = "", close = "" },
 > part_separator = { open = "<In>", close = "<Out>" },
+> inverse_separator = { open = "tab", close = "TAB" },
 > ```
 > ![separator_as_string](https://github.com/imsi32/yatline.yazi/assets/81227251/cef82843-6338-4bd4-ade4-15688f5c2ada)
 
@@ -48,7 +50,7 @@ These colors are used in the permission component.
 > ```
 > ![permissions](https://github.com/imsi32/yatline.yazi/assets/81227251/aa0bab73-daaf-41ca-93b3-99b77eca55e8)
 
-# Tabs
+# Tabs Width
 Tab's width can be changed in config. If the tab width is small, there will be no text which will be shown. Otherwise, name of tab's current directory's name will be shown.
 
 > e.g. With name:
@@ -62,6 +64,16 @@ Tab's width can be changed in config. If the tab width is small, there will be n
 > tab_width = 0,
 > ```
 > ![tabs_zero_width](https://github.com/imsi32/yatline.yazi/assets/81227251/8d09c454-6697-49d5-b81f-2beb5de6a3ba)
+
+# Tab Use Inverse Separator
+Tab before the active tab will use inverse separator. It is useful when header-line and status-line are backgroundless.
+
+> e.g.
+> ```lua
+> tab_use_inverse = true,
+> ```
+> ![tab_use_inverse](https://github.com/imsi32/yatline.yazi/assets/81227251/efd2f3f2-6c97-4b9f-80b0-d61df90aa7e5)
+
 
 # Count
 These icons from [Nerd Fonts](https://www.nerdfonts.com/) (or any length of string) and foreground colors are used in the count component.
@@ -88,6 +100,30 @@ These icons from [Nerd Fonts](https://www.nerdfonts.com/) (or any length of stri
 > ```
 > ![task_states](https://github.com/imsi32/yatline.yazi/assets/81227251/592e38b0-6035-4e2b-a71b-c86ef4489b22)  
 > ![task_workload](https://github.com/imsi32/yatline.yazi/assets/81227251/30306058-4672-4e1e-be3d-b4844718fec9)
+
+# Background
+Makes the background color of both header-line and status-line same with section-c.
+
+> e.g.
+> ```lua
+> show_background = false,
+> ```
+> ![show_background_false](https://github.com/imsi32/yatline.yazi/assets/81227251/7103a05a-62e3-4ce3-a6cc-7f7444ca686e)
+
+> e.g.
+> ```lua
+> show_background = true,
+> ```
+> ![show_background_true](https://github.com/imsi32/yatline.yazi/assets/81227251/7e24e60b-ce01-47ec-95c4-51c4fd580407)
+
+# Display
+If either header-line or status-line want to removed completely, these values can be set to false.
+
+> e.g. Removing both header-line and status-line:
+> ```lua
+> display_header_line = false,
+> display_status_line = false,
+> ```
 
 # Lines
 There is two line: header-line and status-line. For each line there two side to be considered: left and right. For each side there are three section: a, b and c. For each section any number of components can be added. If there is no component in line, Yazi's equivalent line will be used instead of that line.
