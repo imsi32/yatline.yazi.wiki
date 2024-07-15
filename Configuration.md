@@ -1,7 +1,15 @@
+# Theme
+Theme contains other style related config parameters to late you easily change it. For theme creation see theming page. Theme contains following config parameter types:
+1. Separator
+2. Sections
+3. Permissions
+4. Count
+5. Tasks
+
 # Separator
 Separators are placed between components. Their colors are decided by these component's types. They can be configured as icon from [Nerd Fonts](https://www.nerdfonts.com/) or any length of string.
 
-> e.g. Using icons:
+> e.g. Using icons (Default):
 > ```lua
 > section_separator = { open = "", close = "" },
 > part_separator = { open = "", close = "" },
@@ -19,6 +27,20 @@ Separators are placed between components. Their colors are decided by these comp
 
 # Sections
 Each side of either header-line or status-line contains 3 sections. For each section you can set its background and foreground colors in config and in the [‎set_component_style‎](https://github.com/imsi32/yatline.yazi/blob/973d762dd67d49094ad290522d142b6e0223be82/init.lua#L133) function you can use method of [Style](https://yazi-rs.github.io/docs/plugins/layout#style). Moreover, section-a will change its color according to the active tab's mode.
+
+> e.g. (Default):
+> ```lua
+> style_a = {
+> 	fg = "black",
+> 	bg_mode = {
+> 		normal = "white",
+> 		select = "brightyellow",
+> 		un_set = "brightred"
+> 	}
+> },
+> style_b = { bg = "brightblack", fg = "brightwhite" },
+> style_c = { bg = "black", fg = "brightwhite" },
+> ```
 
 > e.g. Sections style:
 > ```lua
@@ -40,20 +62,20 @@ Each side of either header-line or status-line contains 3 sections. For each sec
 # Permissions
 These colors are used in the permission component.
 
-> e.g. Permission foreground colors:
+> e.g. Permission foreground colors (default):
 > ```lua
 > permissions_t_fg = "green",
 > permissions_r_fg = "yellow",
 > permissions_w_fg = "red",
 > permissions_x_fg = "cyan",
-> permissions_s_fg = "darkgray",
+> permissions_s_fg = "white",
 > ```
 > ![permissions](https://github.com/imsi32/yatline.yazi/assets/81227251/aa0bab73-daaf-41ca-93b3-99b77eca55e8)
 
 # Tabs Width
 Tab's width can be changed in config. If the tab width is small, there will be no text which will be shown. Otherwise, name of tab's current directory's name will be shown.
 
-> e.g. With name:
+> e.g. With name (default):
 > ```lua
 > tab_width = 20,
 > ```
@@ -68,6 +90,11 @@ Tab's width can be changed in config. If the tab width is small, there will be n
 # Tab Use Inverse Separator
 Tab before the active tab will use inverse separator. It is useful when header-line and status-line are backgroundless.
 
+> e.g. (default)
+> ```lua
+> tab_use_inverse = false,
+> ```
+
 > e.g.
 > ```lua
 > tab_use_inverse = true,
@@ -78,7 +105,7 @@ Tab before the active tab will use inverse separator. It is useful when header-l
 # Count
 These icons from [Nerd Fonts](https://www.nerdfonts.com/) (or any length of string) and foreground colors are used in the count component.
 
-> e.g. Count configuration:
+> e.g. Count configuration (default):
 > ``` lua
 > selected = { icon = "󰻭", fg = "yellow" },
 > copied = { icon = "", fg = "green" },
@@ -90,7 +117,7 @@ These icons from [Nerd Fonts](https://www.nerdfonts.com/) (or any length of stri
 # Tasks
 These icons from [Nerd Fonts](https://www.nerdfonts.com/) (or any length of string) and foreground colors are used in the task related components.
 
-> e.g. Tasks configuration:
+> e.g. Tasks configuration (default):
 > ``` lua
 > total = { icon = "󰮍", fg = "yellow" },
 > succ = { icon = "", fg = "green" },
@@ -110,7 +137,7 @@ Makes the background color of both header-line and status-line same with section
 > ```
 > ![show_background_false](https://github.com/imsi32/yatline.yazi/assets/81227251/7103a05a-62e3-4ce3-a6cc-7f7444ca686e)
 
-> e.g.
+> e.g. (default)
 > ```lua
 > show_background = true,
 > ```
@@ -119,6 +146,12 @@ Makes the background color of both header-line and status-line same with section
 # Display
 If either header-line or status-line want to removed completely, these values can be set to false.
 
+> e.g. (default)
+> ```lua
+> display_header_line = true,
+> display_status_line = true,
+> ```
+
 > e.g. Removing both header-line and status-line:
 > ```lua
 > display_header_line = false,
@@ -126,7 +159,7 @@ If either header-line or status-line want to removed completely, these values ca
 > ```
 
 # Lines
-There is two line: header-line and status-line. For each line there two side to be considered: left and right. For each side there are three section: a, b and c. For each section any number of components can be added. If there is no component in line, Yazi's equivalent line will be used instead of that line.
+There is two line: header-line and status-line. For each line there two side to be considered: left and right. For each side there are three section: a, b and c. For each section any number of components can be added. If there is no component in line, Yazi's equivalent line will be used instead of that line (Default).
 
 > e.g. Lines configuration:
 > ``` lua
