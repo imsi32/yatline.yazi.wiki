@@ -21,6 +21,7 @@ git clone https://github.com/imsi32/yatline.yazi.git ~/.config/yazi/plugins/yatl
 ```
 
 # Default Configs
+Default configuration for each config parameters can be seen in configuration page. Following configs shows all possible config parameters but all of them are optional.
 ## Both Header-line and Status-Line Config
 ![yatline](https://github.com/imsi32/yatline.yazi/assets/81227251/dade37fb-e258-478d-8c8e-f6224f0f31c5)
 
