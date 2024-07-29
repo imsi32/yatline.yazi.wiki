@@ -1,6 +1,9 @@
 > [!NOTE]
 You do not have to use theme if you want to use your own theme in your config. Theme is implemented because it makes downloading theme from different sources much more easier.
 
+> [!NOTE]
+> To find themes that already created see [yatline-themes](https://github.com/imsi32/yatline-themes).
+
 To create your own theme follow these steps:  
 1. Create a Yazi plugin for example `my-theme.yazi`. See https://yazi-rs.github.io/docs/plugins/overview for more information.  
 2. Inside of the `init.lua` file. Create a theme variable such as:
