@@ -158,6 +158,21 @@ If either header-line or status-line want to removed completely, these values ca
 > display_status_line = false,
 > ```
 
+# Component Positions
+Move header-line, status-line and tab to your desired place.
+
+> e.g. (default)
+> ```lua
+> component_positions = { "header", "tab", "status" },
+> ```
+
+> e.g. Moving status-line to top of the window:
+> ```lua
+> component_positions = { "status", "header", "tab" },
+> ```
+![status-line_at_the_top](https://github.com/user-attachments/assets/d1453346-0f7b-42e3-9b87-e57bf3378489)
+
+
 # Lines
 There is two line: header-line and status-line. For each line there two side to be considered: left and right. For each side there are three section: a, b and c. For each section any number of components can be added. If there is no component in line, Yazi's equivalent line will be used instead of that line (Default).
 
