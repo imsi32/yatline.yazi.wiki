@@ -6,6 +6,13 @@ Yatline is a plugin for Yazi, a terminal file manager. It customize both header-
 2) Nerd Fonts (optional): https://www.nerdfonts.com/
 
 # Installation
+## Recommended
+1) Install the plugin through following command:
+``` bash
+ya pack -a imsi32/yatline
+```
+2) Inside of Yazi config file, add one of the following configurations given below.
+
 ## General
 1) Download the repository.
 2) If the directory is downloaded as zip file, extract it.
@@ -21,7 +28,63 @@ git clone https://github.com/imsi32/yatline.yazi.git ~/.config/yazi/plugins/yatl
 ```
 
 # Default Configs
-Default configuration for each config parameters can be seen in configuration page. Following configs shows all possible config parameters but all of them are optional.
+Default configuration for each config parameters can be seen in configuration page of this wiki. Following configs shows example config parameters for newcomers.
+
+## Minimal Config
+``` lua
+require("yatline"):setup({
+	header_line = {
+		left = {
+			section_a = {
+        			{type = "line", custom = false, name = "tabs", params = {"left"}},
+			},
+			section_b = {
+			},
+			section_c = {
+			}
+		},
+		right = {
+			section_a = {
+        			{type = "string", custom = false, name = "date", params = {"%A, %d %B %Y"}},
+			},
+			section_b = {
+        			{type = "string", custom = false, name = "date", params = {"%X"}},
+			},
+			section_c = {
+			}
+		}
+	},
+
+	status_line = {
+		left = {
+			section_a = {
+        			{type = "string", custom = false, name = "tab_mode"},
+			},
+			section_b = {
+        			{type = "string", custom = false, name = "hovered_size"},
+			},
+			section_c = {
+        			{type = "string", custom = false, name = "hovered_path"},
+        			{type = "coloreds", custom = false, name = "count"},
+			}
+		},
+		right = {
+			section_a = {
+        			{type = "string", custom = false, name = "cursor_position"},
+			},
+			section_b = {
+        			{type = "string", custom = false, name = "cursor_percentage"},
+			},
+			section_c = {
+        			{type = "string", custom = false, name = "hovered_file_extension", params = {true}},
+        			{type = "coloreds", custom = false, name = "permissions"},
+			}
+		}
+	},
+})
+
+```
+
 ## Both Header-line and Status-Line Config
 ![yatline](https://github.com/imsi32/yatline.yazi/assets/81227251/dade37fb-e258-478d-8c8e-f6224f0f31c5)
 
