@@ -42,7 +42,15 @@ Create a component that has hovered file's mime.
 > {type = "string", custom = false, name = "hovered_mime"},
 > ```
 
-### Hovered Path
+### Hovered Ownership
+Create a component that has hovered file's user and group ownership.
+
+> e.g.
+> ```lua
+> {type = "string", custom = false, name = "hovered_ownership"},
+> ```
+
+### Hovered File Extension
 Create a component that has hovered file's or directory's extension.
 
 > e.g.
