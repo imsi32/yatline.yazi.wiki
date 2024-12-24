@@ -89,11 +89,12 @@ require("yatline"):setup({
 
 ```
 
-## Both Header-line and Status-Line Config
-![yatline](https://github.com/imsi32/yatline.yazi/assets/81227251/dade37fb-e258-478d-8c8e-f6224f0f31c5)
+## Config With Default Configuration Parameters
+![Default-Config](https://github.com/user-attachments/assets/e27b270f-04ed-4968-9661-2f2476f0db10)
 
-```lua
+``` lua
 require("yatline"):setup({
+	--theme = my_theme,
 	section_separator = { open = "", close = "" },
 	part_separator = { open = "", close = "" },
 	inverse_separator = { open = "", close = "" },
@@ -101,19 +102,19 @@ require("yatline"):setup({
 	style_a = {
 		fg = "black",
 		bg_mode = {
-			normal = "#a89984",
-			select = "#d79921",
-			un_set = "#d65d0e"
+			normal = "white",
+			select = "brightyellow",
+			un_set = "brightred"
 		}
 	},
-	style_b = { bg = "#665c54", fg = "#ebdbb2" },
-	style_c = { bg = "#3c3836", fg = "#a89984" },
+	style_b = { bg = "brightblack", fg = "brightwhite" },
+	style_c = { bg = "black", fg = "brightwhite" },
 
 	permissions_t_fg = "green",
 	permissions_r_fg = "yellow",
 	permissions_w_fg = "red",
 	permissions_x_fg = "cyan",
-	permissions_s_fg = "darkgray",
+	permissions_s_fg = "white",
 
 	tab_width = 20,
 	tab_use_inverse = false,
@@ -132,6 +133,8 @@ require("yatline"):setup({
 
 	display_header_line = true,
 	display_status_line = true,
+
+	component_positions = { "header", "tab", "status" },
 
 	header_line = {
 		left = {
@@ -164,7 +167,7 @@ require("yatline"):setup({
         			{type = "string", custom = false, name = "hovered_size"},
 			},
 			section_c = {
-        			{type = "string", custom = false, name = "hovered_name"},
+        			{type = "string", custom = false, name = "hovered_path"},
         			{type = "coloreds", custom = false, name = "count"},
 			}
 		},
@@ -183,6 +186,7 @@ require("yatline"):setup({
 	},
 })
 ```
+
 ## Only Header-line Config
 ![Only-Header-Line-Config](https://github.com/user-attachments/assets/53f11e80-5407-4fa2-a76a-9850cea235cf)
 
