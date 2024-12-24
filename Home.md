@@ -31,8 +31,12 @@ git clone https://github.com/imsi32/yatline.yazi.git ~/.config/yazi/plugins/yatl
 Default configuration for each config parameters can be seen in configuration page of this wiki. Following configs shows example config parameters for newcomers.
 
 ## Minimal Config
+![minimal config](https://github.com/user-attachments/assets/6a8052cc-fbc8-45be-a8ff-e8ea18e7442c)
+
 ``` lua
 require("yatline"):setup({
+	show_background = false,
+
 	header_line = {
 		left = {
 			section_a = {
