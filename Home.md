@@ -184,48 +184,12 @@ require("yatline"):setup({
 })
 ```
 ## Only Header-line Config
-![yatline_header](https://github.com/imsi32/yatline.yazi/assets/81227251/afb22237-8cc0-4c5a-ba3b-fd655ffa3266)
+![Only-Header-Line-Config](https://github.com/user-attachments/assets/53f11e80-5407-4fa2-a76a-9850cea235cf)
+
 
 ```lua
 require("yatline"):setup({
-	section_separator = { open = "", close = "" },
-	part_separator = { open = "", close = "" },
-	inverse_separator = { open = "", close = "" },
-
-	style_a = {
-		fg = "black",
-		bg_mode = {
-			normal = "#a89984",
-			select = "#d79921",
-			un_set = "#d65d0e"
-		}
-	},
-	style_b = { bg = "#665c54", fg = "#ebdbb2" },
-	style_c = { bg = "#3c3836", fg = "#a89984" },
-
-	permissions_t_fg = "green",
-	permissions_r_fg = "yellow",
-	permissions_w_fg = "red",
-	permissions_x_fg = "cyan",
-	permissions_s_fg = "darkgray",
-
-	tab_width = 20,
-	tab_use_inverse = false,
-
-	selected = { icon = "󰻭", fg = "yellow" },
-	copied = { icon = "", fg = "green" },
-	cut = { icon = "", fg = "red" },
-
-	total = { icon = "󰮍", fg = "yellow" },
-	succ = { icon = "", fg = "green" },
-	fail = { icon = "", fg = "red" },
-	found = { icon = "󰮕", fg = "blue" },
-	processed = { icon = "󰐍", fg = "green" },
-
 	show_background = true,
-
-	display_header_line = true,
-	display_status_line = true,
 
 	header_line = {
 		left = {
@@ -239,9 +203,9 @@ require("yatline"):setup({
 		},
 		right = {
 			section_a = {
+        			{type = "coloreds", custom = true, name = {{" 󰇥 ", "#3c3836"}}},
 			},
 			section_b = {
-        			{type = "coloreds", custom = true, name = {{" 󰇥 ", "#3c3836"}}},
 			},
 			section_c = {
         			{type = "coloreds", custom = false, name = "count"},
@@ -271,49 +235,12 @@ require("yatline"):setup({
 ```
 
 ## Only Status-line Config
-![yatline_status](https://github.com/imsi32/yatline.yazi/assets/81227251/87f22ffd-4510-43a6-a6a9-59020692d278)
+![Only-Status-Line-Config](https://github.com/user-attachments/assets/b58fa8a8-f4e1-4929-bea3-dc5c98da7014)
 
 
 ```lua
 require("yatline"):setup({
-	section_separator = { open = "", close = "" },
-	part_separator = { open = "", close = "" },
-	inverse_separator = { open = "", close = "" },
-
-	style_a = {
-		fg = "black",
-		bg_mode = {
-			normal = "#a89984",
-			select = "#d79921",
-			un_set = "#d65d0e"
-		}
-	},
-	style_b = { bg = "#665c54", fg = "#ebdbb2" },
-	style_c = { bg = "#3c3836", fg = "#a89984" },
-
-	permissions_t_fg = "green",
-	permissions_r_fg = "yellow",
-	permissions_w_fg = "red",
-	permissions_x_fg = "cyan",
-	permissions_s_fg = "darkgray",
-
-	tab_width = 20,
-	tab_use_inverse = false,
-
-	selected = { icon = "󰻭", fg = "yellow" },
-	copied = { icon = "", fg = "green" },
-	cut = { icon = "", fg = "red" },
-
-	total = { icon = "󰮍", fg = "yellow" },
-	succ = { icon = "", fg = "green" },
-	fail = { icon = "", fg = "red" },
-	found = { icon = "󰮕", fg = "blue" },
-	processed = { icon = "󰐍", fg = "green" },
-
 	show_background = true,
-
-	display_header_line = true,
-	display_status_line = true,
 
 	header_line = {
 		left = {
