@@ -18,12 +18,22 @@ Create a component that has hovered file's or directory's name.
 > {type = "string", custom = false, name = "hovered_name"},
 > ```
 
+> e.g. With default config parameters
+> ```lua
+> {type = "string", custom = false, name = "hovered_name", params = {{ trimed = false, show_symlink = false, max_length=24, trim_length=10 }},
+> ```
+
 ### Hovered Path
 Create a component that has hovered file's or directory's path.
 
 > e.g.
 > ```lua
 > {type = "string", custom = false, name = "hovered_path"},
+> ```
+
+> e.g. With default config parameters
+> ```lua
+> {type = "string", custom = false, name = "hovered_path", params = {{ trimed = false, max_length=24, trim_length=10 }},
 > ```
 
 ### Hovered Size
@@ -64,6 +74,11 @@ Create a component that has current active tab's path.
 > e.g.
 > ```lua
 > {type = "string", custom = false, name = "tab_path"},
+> ```
+
+> e.g. With default config parameters.
+> ```lua
+> {type = "string", custom = false, name = "tab_path", params = {{ trimed = false, max_length=24, trim_length=10 }},
 > ```
 
 ### Tab Mode
