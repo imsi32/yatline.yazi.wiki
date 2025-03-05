@@ -33,6 +33,8 @@ local theme = {
 	selected = { icon = "󰻭", fg = "yellow" },
 	copied = { icon = "", fg = "green" },
 	cut = { icon = "", fg = "red" },
+	files = { icon = "", fg = "blue" },
+	filtereds = { icon = "", fg = "magenta" },
 
 	total = { icon = "󰮍", fg = "yellow" },
 	succ = { icon = "", fg = "green" },
