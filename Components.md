@@ -144,14 +144,21 @@ Create a component that has hovered file's or directory's permissions. Colors of
 
 
 ### Count
-Create a component that has number of selected and yanked (copied or cut) files of the active tab. Colors of these component can be configured in config.
+Create a component that has number of selected and yanked (copied or cut) files of the active tab. If the `filter` parameter is set `true`, it will also show current active tabs' number of files or filtered files, by default it is `false`. Colors of these component can be configured in config.
 
-> e.g.
+> e.g. 
 > ```lua
 > {type = "coloreds", custom = false, name = "count"},
 > ```
 > ![count_selected_and_copied](https://github.com/imsi32/yatline.yazi/assets/81227251/4780677c-7e35-4a4c-93a4-6dc99d5b287b)  
 > ![count_selected_and_cut](https://github.com/imsi32/yatline.yazi/assets/81227251/860d1376-39b8-4b06-ab7a-2b8d5214f6b6)
+
+> e.g. With additional 'filter' parameter
+> ```lua
+> {type = "coloreds", custom = false, name = "count", params = "true"},
+> ```
+> ![count_number_of_files](https://github.com/user-attachments/assets/47c0f476-0d6f-4539-9e41-33c45c8fb436)  
+> ![count_number_of_filtered_files](https://github.com/user-attachments/assets/0bbc1b28-6d56-49c7-81f3-baf27afc313a)
 
 
 ### Task States
