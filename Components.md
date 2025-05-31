@@ -53,7 +53,7 @@ Create a component that has hovered file's mime.
 > ```
 
 ### Hovered Ownership
-Create a component that has hovered file's user and group ownership.
+Create a component that has hovered file's user and group ownership. Only for unix-like systems.
 
 > e.g.
 > ```lua
@@ -134,7 +134,7 @@ A custom parameter lets you create components from the given coloreds in name pa
 
 ## Default
 ### Permissions
-Create a component that has hovered file's or directory's permissions. Colors of these component can be configured in config.
+Create a component that has hovered file's or directory's permissions. Colors of these component can be configured in config. Only for unix-like systems.
 
 > e.g.
 > ```lua
