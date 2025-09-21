@@ -87,21 +87,6 @@ Tab's width can be changed in config. If the tab width is small, there will be n
 > ```
 > ![tabs_zero_width](https://github.com/imsi32/yatline.yazi/assets/81227251/8d09c454-6697-49d5-b81f-2beb5de6a3ba)
 
-# Tab Use Inverse Separator
-Tab before the active tab will use inverse separator. It is useful when header-line and status-line are backgroundless.
-
-> e.g. (default)
-> ```lua
-> tab_use_inverse = false,
-> ```
-
-> e.g.
-> ```lua
-> tab_use_inverse = true,
-> ```
-> ![tab_use_inverse](https://github.com/imsi32/yatline.yazi/assets/81227251/efd2f3f2-6c97-4b9f-80b0-d61df90aa7e5)
-
-
 # Count
 These icons from [Nerd Fonts](https://www.nerdfonts.com/) (or any length of string) and foreground colors are used in the count component.
 
