@@ -155,7 +155,7 @@ Create a component that has number of selected and yanked (copied or cut) files 
 
 > e.g. With additional 'filter' parameter
 > ```lua
-> {type = "coloreds", custom = false, name = "count", params = "true"},
+> {type = "coloreds", custom = false, name = "count", params = { true }},
 > ```
 > ![count_number_of_files](https://github.com/user-attachments/assets/47c0f476-0d6f-4539-9e41-33c45c8fb436)  
 > ![count_number_of_filtered_files](https://github.com/user-attachments/assets/0bbc1b28-6d56-49c7-81f3-baf27afc313a)
