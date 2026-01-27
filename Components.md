@@ -18,9 +18,17 @@ Create a component that has hovered file's or directory's name.
 > {type = "string", custom = false, name = "hovered_name"},
 > ```
 
+#### Parameters:
+``` lua
+--- @param trimmed? boolean Whether to trim the filename if it is too long (default: false)
+--- @param max_length? integer Maximum length of the filename (default: 24)
+--- @param trim_length? integer Length of each end when trimming (default: 10)
+--- @param show_symlink? boolean Whether to show symlink target (default: false)
+```
+
 > e.g. With default config parameters
 > ```lua
-> {type = "string", custom = false, name = "hovered_name", params = {{ trimed = false, show_symlink = false, max_length=24, trim_length=10 }},
+> {type = "string", custom = false, name = "hovered_name", params = { false, 24, 10, false },
 > ```
 
 ### Hovered Path
@@ -31,9 +39,16 @@ Create a component that has hovered file's or directory's path.
 > {type = "string", custom = false, name = "hovered_path"},
 > ```
 
+#### Parameters:
+``` lua
+--- @param trimmed? boolean Whether to trim the file path if it is too long (default: false)
+--- @param max_length? integer Maximum length of the file path (default: 24)
+--- @param trim_length? integer Length of each end when trimming (default: 10)
+```
+
 > e.g. With default config parameters
 > ```lua
-> {type = "string", custom = false, name = "hovered_path", params = {{ trimed = false, max_length=24, trim_length=10 }},
+> {type = "string", custom = false, name = "hovered_path", params = { false, 24, 10 },
 > ```
 
 ### Hovered Size
@@ -68,6 +83,16 @@ Create a component that has hovered file's or directory's extension.
 > {type = "string", custom = false, name = "hovered_file_extension"},
 > ```
 
+#### Parameters:
+``` lua
+--- @param show_icon? boolean Whether or not an icon will be shown. (default: false)
+```
+
+> e.g. With default config parameters
+> ```lua
+> {type = "string", custom = false, name = "hovered_file_extension", params = { false },
+> ```
+
 ### Tab Path
 Create a component that has current active tab's path.
 
@@ -76,9 +101,70 @@ Create a component that has current active tab's path.
 > {type = "string", custom = false, name = "tab_path"},
 > ```
 
+#### Parameters:
+``` lua
+--- @param trimmed? boolean Whether to trim the file path if it is too long (default: false)
+--- @param max_length? integer Maximum length of the file path (default: 24)
+--- @param trim_length? integer Length of each end when trimming (default: 10)
+```
+
 > e.g. With default config parameters.
 > ```lua
-> {type = "string", custom = false, name = "tab_path", params = {{ trimed = false, max_length=24, trim_length=10 }},
+> {type = "string", custom = false, name = "tab_path", params = { false, 24, 10 },
+> ```
+
+### Filter Query
+Create a component that has filter query.
+
+> e.g.
+> ```lua
+> {type = "string", custom = false, name = "filter_query"},
+> ```
+
+#### Parameters:
+``` lua
+--- @param key? string Key value that indicates filtered query (default: "filter:")
+```
+
+> e.g. With default config parameters.
+> ```lua
+> {type = "string", custom = false, name = "filter_query", params = { "filter:" },
+> ```
+
+### Search Query
+Create a component that has search query.
+
+> e.g.
+> ```lua
+> {type = "string", custom = false, name = "search_query"},
+> ```
+
+#### Parameters:
+``` lua
+--- @param key? string Key value that indicates searched query (default: "search:")
+```
+
+> e.g. With default config parameters.
+> ```lua
+> {type = "string", custom = false, name = "search_query", params = { "search:" },
+> ```
+
+### Finder Query
+Create a component that has finder query.
+
+> e.g.
+> ```lua
+> {type = "string", custom = false, name = "finder_query"},
+> ```
+
+#### Parameters:
+``` lua
+--- @param key? string Key value that indicates finded query (default: "find:")
+```
+
+> e.g. With default config parameters.
+> ```lua
+> {type = "string", custom = false, name = "finder_query", params = { "find:" },
 > ```
 
 ### Tab Mode
@@ -89,7 +175,7 @@ Create a component that has active tab's mode.
 > {type = "string", custom = false, name = "tab_mode"},
 > ```
 
-### Tab Mode
+### Tab Number of Files
 Create a component that has number of files in the current active tab.
 
 > e.g.
@@ -115,6 +201,11 @@ Create a component that has cursor's percentage in the current active tab.
 
 ### Date
 Create a component that has date according to the given format (See [formats](https://www.lua.org/pil/22.1.html)).
+
+#### Parameters:
+``` lua
+--- @param format string Format for giving desired date or time values.
+```
 
 > e.g.
 > ```lua
