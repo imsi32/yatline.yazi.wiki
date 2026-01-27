@@ -37,10 +37,8 @@ local theme = {
 	filtereds = { icon = "", fg = "magenta" },
 
 	total = { icon = "󰮍", fg = "yellow" },
-	succ = { icon = "", fg = "green" },
-	fail = { icon = "", fg = "red" },
-	found = { icon = "󰮕", fg = "blue" },
-	processed = { icon = "󰐍", fg = "green" },
+	success = { icon = "", fg = "green" },
+	failed = { icon = "", fg = "red" },
 }
 ```
 3. Return the value to be able to use in our config by doing:
