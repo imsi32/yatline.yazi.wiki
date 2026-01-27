@@ -18,7 +18,7 @@ Create a component that has hovered file's or directory's name.
 > {type = "string", custom = false, name = "hovered_name"},
 > ```
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param trimmed? boolean Whether to trim the filename if it is too long (default: false)
 --- @param max_length? integer Maximum length of the filename (default: 24)
@@ -39,7 +39,7 @@ Create a component that has hovered file's or directory's path.
 > {type = "string", custom = false, name = "hovered_path"},
 > ```
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param trimmed? boolean Whether to trim the file path if it is too long (default: false)
 --- @param max_length? integer Maximum length of the file path (default: 24)
@@ -83,7 +83,7 @@ Create a component that has hovered file's or directory's extension.
 > {type = "string", custom = false, name = "hovered_file_extension"},
 > ```
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param show_icon? boolean Whether or not an icon will be shown. (default: false)
 ```
@@ -101,7 +101,7 @@ Create a component that has current active tab's path.
 > {type = "string", custom = false, name = "tab_path"},
 > ```
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param trimmed? boolean Whether to trim the file path if it is too long (default: false)
 --- @param max_length? integer Maximum length of the file path (default: 24)
@@ -121,7 +121,7 @@ Create a component that has filter query.
 > {type = "string", custom = false, name = "filter_query"},
 > ```
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param key? string Key value that indicates filtered query (default: "filter:")
 ```
@@ -139,7 +139,7 @@ Create a component that has search query.
 > {type = "string", custom = false, name = "search_query"},
 > ```
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param key? string Key value that indicates searched query (default: "search:")
 ```
@@ -157,7 +157,7 @@ Create a component that has finder query.
 > {type = "string", custom = false, name = "finder_query"},
 > ```
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param key? string Key value that indicates finded query (default: "find:")
 ```
@@ -202,7 +202,7 @@ Create a component that has cursor's percentage in the current active tab.
 ### Date
 Create a component that has date according to the given format (See [formats](https://www.lua.org/pil/22.1.html)).
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param format string Format for giving desired date or time values.
 ```
@@ -243,7 +243,7 @@ Create a component that has number of selected and yanked (copied or cut) files 
 > <img width="69" height="23" alt="count" src="https://github.com/user-attachments/assets/b596adfc-bf18-45c3-aa2d-48a60fd30546" /> <br/>
 > <img width="69" height="23" alt="count" src="https://github.com/user-attachments/assets/aba06735-e06b-4b96-b044-11bbd10130b2" />
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param filter? boolean Whether or not number of files (or filtered files) will be shown. (default: false)
 --- @param zero_check? boolean Whether or not counts will be shown if count is zero. (default: false)
@@ -270,7 +270,7 @@ Create a component that has number of task states. Colors of these component can
 > ```
 > <img width="104" height="23" alt="task_states" src="https://github.com/user-attachments/assets/35bdf76b-559e-44e9-b850-1ceecdd99b93" />
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param zero_check? boolean Whether or not counts will be shown if count is zero. (default: false)
 ```
@@ -283,7 +283,7 @@ Create a component that has number of task states. Colors of these component can
 ### String-based Component
 Create a component that has a colored string-based component.
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param component_name string String based component's name.
 --- @param fg Color Desired foreground color.
@@ -318,7 +318,7 @@ Create a component that shows tabs. The side which will be in needs to be writte
 > <img width="427" height="23" alt="tabs" src="https://github.com/user-attachments/assets/cc67d052-7f5d-4a0f-9864-af3daa1c656c" /> <br/>
 > <img width="427" height="23" alt="tabs" src="https://github.com/user-attachments/assets/c4c1ae71-f4eb-4858-970c-68b3643830e9" />
 
-#### Parameters:
+**Parameters:**
 ``` lua
 --- @param side? string Left or right side of the either header-line or status-line. (default: "left")
 ```
