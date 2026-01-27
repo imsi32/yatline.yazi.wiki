@@ -105,13 +105,10 @@ These icons from [Nerd Fonts](https://www.nerdfonts.com/) (or any length of stri
 > e.g. Tasks configuration (default):
 > ``` lua
 > total = { icon = "󰮍", fg = "yellow" },
-> succ = { icon = "", fg = "green" },
-> fail = { icon = "", fg = "red" },
-> found = { icon = "󰮕", fg = "blue" },
-> processed = { icon = "󰐍", fg = "green" },
+> success = { icon = "", fg = "green" },
+> failed = { icon = "", fg = "red" },
 > ```
 > ![task_states](https://github.com/imsi32/yatline.yazi/assets/81227251/592e38b0-6035-4e2b-a71b-c86ef4489b22)  
-> ![task_workload](https://github.com/imsi32/yatline.yazi/assets/81227251/30306058-4672-4e1e-be3d-b4844718fec9)
 
 # Background
 Makes the background color of both header-line and status-line same with section-c.
