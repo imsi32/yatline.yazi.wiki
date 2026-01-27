@@ -25,6 +25,14 @@ Separators are placed between components. Their colors are decided by these comp
 > ```
 > ![separator_as_string](https://github.com/imsi32/yatline.yazi/assets/81227251/cef82843-6338-4bd4-ade4-15688f5c2ada)
 
+# Padding
+Padding is placed around components. Their size depends on the multiplication of given number with a single space.
+
+> e.g. (Default):
+> ```lua
+> padding = { inner = 1, outer = 1 },
+> ```
+
 # Sections
 Each side of either header-line or status-line contains 3 sections. For each section you can set its background and foreground colors in config and in the [‎set_component_style‎](https://github.com/imsi32/yatline.yazi/blob/973d762dd67d49094ad290522d142b6e0223be82/init.lua#L133) function you can use method of [Style](https://yazi-rs.github.io/docs/plugins/layout#style). Moreover, section-a will change its color according to the active tab's mode.
 
@@ -95,9 +103,14 @@ These icons from [Nerd Fonts](https://www.nerdfonts.com/) (or any length of stri
 > selected = { icon = "󰻭", fg = "yellow" },
 > copied = { icon = "", fg = "green" },
 > cut = { icon = "", fg = "red" },
+> 
+> files = { icon = "", fg = "blue" },
+> filtereds = { icon = "", fg = "magenta" },
 > ```
-> ![count_selected_and_copied](https://github.com/imsi32/yatline.yazi/assets/81227251/de1c437d-3e47-43a7-874a-f45a7deb2c6c)  
-> ![count_selected_and_cut](https://github.com/imsi32/yatline.yazi/assets/81227251/368408dd-f7ed-4a3e-8c9f-835b3c17323b)
+> <img width="69" height="23" alt="count" src="https://github.com/user-attachments/assets/b596adfc-bf18-45c3-aa2d-48a60fd30546" /> <br/>
+> <img width="69" height="23" alt="count" src="https://github.com/user-attachments/assets/aba06735-e06b-4b96-b044-11bbd10130b2" /> <br/>
+> <img width="104" height="23" alt="count" src="https://github.com/user-attachments/assets/151c39ba-d0c4-40b7-a635-38da187513ca" /> <br/>
+> <img width="104" height="23" alt="count" src="https://github.com/user-attachments/assets/4fec4b6e-18d4-4403-97f0-b50c7990a542" />
 
 # Tasks
 These icons from [Nerd Fonts](https://www.nerdfonts.com/) (or any length of string) and foreground colors are used in the task related components.
