@@ -108,3 +108,11 @@ style_a = {
 style_b = { bg = "reset", fg = "brightwhite" },
 style_c = { bg = "reset", fg = "brightwhite" },
 ```
+
+# Not Setting Color for Coloreds
+
+You can set foreground color to `nil` to use default color.
+
+```lua
+{"hello", nil}
+```
