@@ -73,3 +73,38 @@ Header:children_add(my_plugin_function, 2000, Header.LEFT)
 require("yatline"):setup()
 Status:children_add(my_plugin_function, 2000, Status.LEFT)
 ```
+
+# Using Yazi Lines
+
+To use default Yazi lines instead of Yatline lines. You need to set corresponding line to a empty table.
+
+> This config will use default Yazi header line and default Yatline status line.
+```lua
+require("yatline"):setup({
+	header_line = {},
+})
+```
+
+> This config will use default Yatline header line and default Yazi status line.
+```lua
+require("yatline"):setup({
+	status_line = {},
+})
+```
+
+# Making Sections Background Colorless
+
+To make background of sections colorless (like setting [show_background](https://github.com/imsi32/yatline.yazi/wiki/Configuration#background)), you need to set background color to `reset`.
+
+```lua
+style_a = {
+	fg = "black",
+	bg_mode = {
+		normal = "reset",
+		select = "reset",
+		un_set = "reset"
+	}
+},
+style_b = { bg = "reset", fg = "brightwhite" },
+style_c = { bg = "reset", fg = "brightwhite" },
+```
